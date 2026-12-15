@@ -21,9 +21,10 @@
       "slug": "houdini",
       "topic": "Houdini's death",
       "part": "part2",
-      "status": "scheduled",
+      "status": "posted",
       "file": "2026-09-27_houdini_part2.mp4",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7099952&openWithPostUuid=1416612676205955587"
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7099952&openWithPostUuid=1416612676205955587",
+      "tiktok_video_id": "7690215835763232001"
     },
     {
       "date": "2026-09-28",
@@ -31,8 +32,11 @@
       "slug": "vikings",
       "topic": "Viking horned helmets",
       "part": "part1",
-      "status": "failed",
-      "note": "Part 1 was never built or scheduled (no run on 2026-09-28)."
+      "status": "posted",
+      "file": "2026-09-28_vikings_part1.mp4",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7099952&openWithPostUuid=914390266385220349",
+      "tiktok_video_id": "7690587669495106823",
+      "note": "Published on TikTok via Metricool on 2026-09-28, but the mp4 and topic files were never committed to this repo; videos/2026-09-28_vikings_part1.mp4 is missing."
     },
     {
       "date": "2026-09-29",
@@ -40,9 +44,10 @@
       "slug": "vikings",
       "topic": "Viking horned helmets",
       "part": "part2",
-      "status": "scheduled",
+      "status": "posted",
       "file": "2026-09-29_vikings_part2.mp4",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7099952&openWithPostUuid=8468811209704817752"
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7099952&openWithPostUuid=8468811209704817752",
+      "tiktok_video_id": "7690958130158521620"
     },
     {
       "date": "2026-09-30",
