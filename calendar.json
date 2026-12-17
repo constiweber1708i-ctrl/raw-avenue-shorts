@@ -280,6 +280,102 @@
       "part": "part2",
       "status": "failed",
       "note": "Run on 2026-10-27: page fetches failed again (WebFetch ENOTFOUND, curl 403 from proxy), so no source could be opened and the script could not be fact-checked. Salem Part 1 was also never made (failed 10-26), so Part 2 alone would not work. Nothing built or scheduled. Ideas step skipped."
+    },
+    {
+      "date": "2026-12-18",
+      "time": "18:00",
+      "slug": "washington-teeth",
+      "topic": "George Washington's wooden teeth",
+      "part": "part1",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "18:00",
+      "slug": "washington-teeth",
+      "topic": "George Washington's wooden teeth",
+      "part": "part2",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "18:00",
+      "slug": "gladiators-thumbs",
+      "topic": "Gladiators and thumbs down",
+      "part": "part1",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-21",
+      "time": "18:00",
+      "slug": "gladiators-thumbs",
+      "topic": "Gladiators and thumbs down",
+      "part": "part2",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "18:00",
+      "slug": "knights-armor",
+      "topic": "Knights too heavy to mount",
+      "part": "part1",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:00",
+      "slug": "knights-armor",
+      "topic": "Knights too heavy to mount",
+      "part": "part2",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "18:00",
+      "slug": "medieval-bathing",
+      "topic": "Medieval people never bathed",
+      "part": "part1",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "18:00",
+      "slug": "medieval-bathing",
+      "topic": "Medieval people never bathed",
+      "part": "part2",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "slug": "pyramids-slaves",
+      "topic": "Pyramids built by slaves",
+      "part": "part1",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:00",
+      "slug": "pyramids-slaves",
+      "topic": "Pyramids built by slaves",
+      "part": "part2",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "18:00",
+      "slug": "einstein-math",
+      "topic": "Einstein failed math at school",
+      "part": "part1",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "18:00",
+      "slug": "einstein-math",
+      "topic": "Einstein failed math at school",
+      "part": "part2",
+      "status": "planned"
     }
   ]
 }

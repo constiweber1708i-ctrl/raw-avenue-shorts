@@ -14,27 +14,29 @@ note why below). Take ideas from the top; when fewer than 10 remain, research an
 - Never repeat a topic already in `topics/` or `calendar.json`.
 
 ## Backlog
-1. George Washington's wooden teeth
-2. Gladiators and the "thumbs down" death signal
-3. Knights too heavy to get on their horses
-4. Medieval people never bathed
-5. The pyramids were built by slaves
-6. Einstein failed maths at school
-7. Van Gogh sold only one painting in his life
-8. Betsy Ross sewed the first American flag
-9. Galileo was thrown in a dungeon
-10. Caesar was born by Caesarean section
-11. Salieri poisoned Mozart
-12. Lincoln wrote the Gettysburg Address on an envelope
-13. Ninjas dressed all in black
-14. Benjamin Franklin wanted the turkey as the national bird
-15. The Great Fire of London killed thousands
-16. Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid (a true
+1. Van Gogh sold only one painting in his life
+2. Betsy Ross sewed the first American flag
+3. Galileo was thrown in a dungeon
+4. Caesar was born by Caesarean section
+5. Salieri poisoned Mozart
+6. Lincoln wrote the Gettysburg Address on an envelope
+7. Ninjas dressed all in black
+8. Benjamin Franklin wanted the turkey as the national bird
+9. The Great Fire of London killed thousands
+10. Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid (a true
     "random fact" episode: Part 1 the claim, Part 2 the timeline)
-17. Vikings were filthy (they were known for combing and bathing)
-18. The Pilgrims wore black with buckled hats
-19. Marco Polo brought pasta to Italy
-20. The Wild West was full of daily gunfights
+11. Vikings were filthy (they were known for combing and bathing)
+12. The Pilgrims wore black with buckled hats
+13. Marco Polo brought pasta to Italy
+14. The Wild West was full of daily gunfights
+
+## Moved to calendar on 2026-12-17 (planned)
+- George Washington's wooden teeth (2026-12-18 / 12-19)
+- Gladiators and the "thumbs down" death signal (2026-12-20 / 12-21)
+- Knights too heavy to get on their horses (2026-12-22 / 12-23)
+- Medieval people never bathed (2026-12-24 / 12-25)
+- The pyramids were built by slaves (2026-12-26 / 12-27)
+- Einstein failed maths at school (2026-12-28 / 12-29)
 
 ## Dropped (failed verification)
 - (none yet)
